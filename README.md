@@ -2,6 +2,8 @@
 
 A browser-based birthday surprise microsite with a personalized greeting, media, language support and optional account/settings integrations.
 
+Vietnamese is the default language; visitors can switch to English using the page language control.
+
 ## Local preview
 
 Serve the repository root rather than opening the file directly:
